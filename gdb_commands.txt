@@ -1,0 +1,16 @@
+starti
+break main
+break compute_sum
+continue
+continue
+up
+print readings
+x/5d readings
+down
+next
+next
+print total
+print values
+print count
+backtrace
+continue

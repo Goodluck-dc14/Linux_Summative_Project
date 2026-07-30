@@ -1,0 +1,37 @@
+Order processing system started (queue capacity = 5, total orders = 20)
+[Delivery] Queue empty. Waiting...
+[Kitchen] Prepared order 1 | Queue size: 1
+[Delivery] Starting delivery for order 1 | Queue size: 0
+[Kitchen] Prepared order 2 | Queue size: 1
+[Monitor] Orders prepared: 2 | Orders delivered: 0 | Current Queue size: 1
+[Delivery] Completed delivery for order 1
+[Delivery] Starting delivery for order 2 | Queue size: 0
+[Kitchen] Prepared order 3 | Queue size: 1
+[Kitchen] Prepared order 4 | Queue size: 2
+[Monitor] Orders prepared: 4 | Orders delivered: 1 | Current Queue size: 2
+[Delivery] Completed delivery for order 2
+[Delivery] Starting delivery for order 3 | Queue size: 1
+[Kitchen] Prepared order 5 | Queue size: 2
+[Kitchen] Prepared order 6 | Queue size: 3
+[Delivery] Completed delivery for order 3
+[Delivery] Starting delivery for order 4 | Queue size: 2
+[Kitchen] Prepared order 7 | Queue size: 3
+[Monitor] Orders prepared: 7 | Orders delivered: 3 | Current Queue size: 3
+[Kitchen] Prepared order 8 | Queue size: 4
+[Delivery] Completed delivery for order 4
+[Delivery] Starting delivery for order 5 | Queue size: 3
+[Kitchen] Prepared order 9 | Queue size: 4
+[Monitor] Orders prepared: 9 | Orders delivered: 4 | Current Queue size: 4
+[Kitchen] Prepared order 10 | Queue size: 5
+[Delivery] Completed delivery for order 5
+[Delivery] Starting delivery for order 6 | Queue size: 4
+[Kitchen] Prepared order 11 | Queue size: 5
+[Kitchen] Queue full. Waiting...
+[Delivery] Completed delivery for order 6
+[Delivery] Starting delivery for order 7 | Queue size: 4
+[Kitchen] Prepared order 12 | Queue size: 5
+[Kitchen] Queue full. Waiting...
+[Monitor] Orders prepared: 12 | Orders delivered: 6 | Current Queue size: 5
+...
+[Monitor] Orders prepared: 20 | Orders delivered: 20 | Current Queue size: 0
+All orders processed. System shutting down.

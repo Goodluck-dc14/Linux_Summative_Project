@@ -1,0 +1,89 @@
+Lab equipment booking server listening on port 5050
+Valid users: STU001 STU002 RES001 RES002 LABADMIN
+---- Server Status ----
+Connected users: 1
+  Active: STU001
+Equipment reservation status:
+  [1] Microscope-A -> available
+  [2] Spectrometer-B -> available
+  [3] Centrifuge-C -> available
+  [4] Oscilloscope-D -> available
+  [5] 3DPrinter-E -> available
+-----------------------
+---- Server Status ----
+Connected users: 1
+  Active: STU001
+Equipment reservation status:
+  [1] Microscope-A -> reserved by STU001
+  [2] Spectrometer-B -> available
+  [3] Centrifuge-C -> available
+  [4] Oscilloscope-D -> available
+  [5] 3DPrinter-E -> available
+-----------------------
+---- Server Status ----
+Connected users: 0
+Equipment reservation status:
+  [1] Microscope-A -> reserved by STU001
+  [2] Spectrometer-B -> available
+  [3] Centrifuge-C -> available
+  [4] Oscilloscope-D -> available
+  [5] 3DPrinter-E -> available
+-----------------------
+---- Server Status ----
+Connected users: 1
+  Active: STU002
+Equipment reservation status:
+  [1] Microscope-A -> reserved by STU001
+  [2] Spectrometer-B -> available
+  [3] Centrifuge-C -> available
+  [4] Oscilloscope-D -> available
+  [5] 3DPrinter-E -> available
+-----------------------
+---- Server Status ----
+Connected users: 1
+  Active: STU002
+Equipment reservation status:
+  [1] Microscope-A -> reserved by STU001
+  [2] Spectrometer-B -> available
+  [3] Centrifuge-C -> available
+  [4] Oscilloscope-D -> available
+  [5] 3DPrinter-E -> available
+-----------------------
+---- Server Status ----
+Connected users: 0
+Equipment reservation status:
+  [1] Microscope-A -> reserved by STU001
+  [2] Spectrometer-B -> available
+  [3] Centrifuge-C -> available
+  [4] Oscilloscope-D -> available
+  [5] 3DPrinter-E -> available
+-----------------------
+---- Server Status ----
+Connected users: 1
+  Active: STU002
+Equipment reservation status:
+  [1] Microscope-A -> reserved by STU001
+  [2] Spectrometer-B -> available
+  [3] Centrifuge-C -> available
+  [4] Oscilloscope-D -> available
+  [5] 3DPrinter-E -> available
+-----------------------
+---- Server Status ----
+Connected users: 1
+  Active: STU002
+Equipment reservation status:
+  [1] Microscope-A -> reserved by STU001
+  [2] Spectrometer-B -> reserved by STU002
+  [3] Centrifuge-C -> available
+  [4] Oscilloscope-D -> available
+  [5] 3DPrinter-E -> available
+-----------------------
+---- Server Status ----
+Connected users: 0
+Equipment reservation status:
+  [1] Microscope-A -> reserved by STU001
+  [2] Spectrometer-B -> reserved by STU002
+  [3] Centrifuge-C -> available
+  [4] Oscilloscope-D -> available
+  [5] 3DPrinter-E -> available
+-----------------------

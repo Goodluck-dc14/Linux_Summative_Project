@@ -1,0 +1,34 @@
+warning: opening /proc/self/mem file failed: No such file or directory (2)
+warning: opening /proc/PID/mem file for lwp 345.345 failed: No such file or directory (2)
+
+Program stopped.
+0x00007fffff7cf540 in _start () from /lib64/ld-linux-x86-64.so.2
+Breakpoint 1 at 0x80012ba: file q1.c, line 36.
+Breakpoint 2 at 0x80011d8: file q1.c, line 9.
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+
+Breakpoint 1, main () at q1.c:36
+36	    int count = 5;
+
+Breakpoint 2, compute_sum (values=0x80052a0, count=5) at q1.c:9
+9	    int total = 0;
+#1  0x0000000008001364 in main () at q1.c:54
+54	    sum = compute_sum(readings, count);
+$1 = (int *) 0x80052a0
+0x80052a0:	42	67	55	31
+0x80052b0:	80
+#0  compute_sum (values=0x80052a0, count=5) at q1.c:9
+9	    int total = 0;
+11	    for (i = 0; i < count; i++) {
+12	        total += values[i];
+$2 = 0
+$3 = (int *) 0x80052a0
+$4 = 5
+#0  compute_sum (values=0x80052a0, count=5) at q1.c:12
+#1  0x0000000008001364 in main () at q1.c:54
+Sensor batch summary
+Readings processed: 5
+Total: 275
+Above threshold (50): 3
+[Inferior 1 (process 345) exited normally]

@@ -1,0 +1,53 @@
+=== Failed authentication ===
+Enter user ID:
+BADUSER
+AUTH_FAIL: Unauthorized user
+
+=== Successful reservation (STU001 reserves item 1) ===
+Enter user ID:
+STU001
+AUTH_OK: Authentication successful
+Available equipment:
+1. Microscope-A (available)
+2. Spectrometer-B (available)
+3. Centrifuge-C (available)
+4. Oscilloscope-D (available)
+5. 3DPrinter-E (available)
+Select item number to reserve:
+1
+RESERVE_OK: Microscope-A reserved successfully for STU001
+Session closed. Goodbye, STU001
+
+=== Conflicting reservation (STU002 tries item 1) ===
+Enter user ID:
+STU002
+AUTH_OK: Authentication successful
+Available equipment:
+1. Microscope-A (reserved)
+2. Spectrometer-B (available)
+3. Centrifuge-C (available)
+4. Oscilloscope-D (available)
+5. 3DPrinter-E (available)
+Select item number to reserve:
+1
+RESERVE_FAIL: Microscope-A is already reserved by STU001
+Session closed. Goodbye, STU002
+
+=== Successful reservation of another item (STU002 reserves item 2) ===
+Enter user ID:
+STU002
+AUTH_OK: Authentication successful
+...
+RESERVE_OK: Spectrometer-B reserved successfully for STU002
+Session closed. Goodbye, STU002
+
+=== Server status excerpt during multi-client use ===
+Lab equipment booking server listening on port 5050
+Valid users: STU001 STU002 RES001 RES002 LABADMIN
+---- Server Status ----
+Connected users: 1
+  Active: STU001
+Equipment reservation status:
+  [1] Microscope-A -> reserved by STU001
+  [2] Spectrometer-B -> available
+  ...
