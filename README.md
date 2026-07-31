@@ -5,8 +5,9 @@ assembly file analysis, a Python C extension, a multithreaded producer–consume
 system, and a concurrent TCP client–server booking system.
 
 - **Repository:** https://github.com/Goodluck-dc14/Linux_Summative_Project
-- **Author:** _<your name / student ID>_
-- **Full technical report:** see `Linux_Summative_Full_Report.docx` (static/dynamic
+- **Author:** Ihuoma Goodluck Ogbonna
+- **Presentation** https://youtu.be/XuG9DWGSEWE
+- **Full technical report:** see `Linux_Summative_IhuomaGoodluckOgbonna.pdf` (static/dynamic
   analysis, assembly-to-C reconstruction, synchronization design, protocol
   description, and screenshots of the concurrent client sessions).
 
@@ -297,4 +298,4 @@ disconnects are handled per-thread and never crash the accept loop.
 - [x] `q5_server.c`, `q5_client.c` (+ `q5_sample_output.txt`, `q5_server_log.txt`)
 - [x] This README
 - [x] Full technical report (`Linux_Summative_Full_Report.docx`)
-- [ ] Presentation recording (≤ 8 min) — separate video deliverable
+- [x] Presentation recording  — Video in the document as a link
